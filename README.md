@@ -7,7 +7,7 @@
 ## Make your badge
 
 1. Open [flexinette.com](https://flexinette.com) and sign in with 42. Your level, grade, campus, coalition and photo are filled in for you.
-2. Pick a design, then change the background, colours, photo frame and finish until it looks like you.
+2. Pick a design, then set the background (a clip, your own colours, your photo or none), the photo frame and the finish until it looks like you.
 3. Save it, copy the line and paste it into your `README.md`:
 
 ```md
@@ -24,7 +24,7 @@ These all show one real 42 profile.
 
 <p align="center">
 <img src="examples/card.svg" width="270" alt="Trading card with a holographic finish">
-<img src="examples/wanted.svg" width="270" alt="Wanted poster">
+<img src="examples/wanted.svg" width="270" alt="Wanted poster filled with the student's photo">
 <img src="examples/ring.svg" width="220" alt="Level ring with a diamond finish">
 </p>
 
